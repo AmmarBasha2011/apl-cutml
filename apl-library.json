@@ -1,0 +1,20 @@
+{
+  "name": "cutml",
+  "package": "cutml",
+  "version": "1.0.0",
+  "title": "مكتبة cutml — مكتبة cutml للغة APL للغة APL",
+  "description": "مكتبة cutml للغة APL. كلمات عربية للغة APL تلف حزمة cutml.",
+  "entry": "cutml_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cutml"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cutml"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cutml"
+}
