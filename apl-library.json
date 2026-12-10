@@ -3,7 +3,7 @@
  "package": "cutml",
  "version": "1.0.0",
  "title": "مكتبة cutml للغة APL",
- "description": "مكتبة cutml للغة APL. كلمات عربية للغة APL تلف حزمة cutml.",
+ "description": "تعلّم آلي تقليدي موحّد بأسماء عربية: التشغيل الآلي وشعار واجهة الأوامر.",
  "entry": "cutml_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
